@@ -1,0 +1,6 @@
+com\periplus\pages\HomePage.class
+com\periplus\pages\LoginPage.class
+com\periplus\pages\ProductPage.class
+com\periplus\tests\ShoppingCartTest.class
+com\periplus\pages\CartPage.class
+com\periplus\utils\DriverFactory.class
